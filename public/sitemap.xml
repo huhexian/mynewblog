@@ -5,11 +5,23 @@
     <lastmod>2026-08-10T00:00:00&#43;00:00</lastmod>
   </url>
   <url>
+    <loc>http://localhost:1313/tags/life/</loc>
+    <lastmod>2026-12-12T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>http://localhost:1313/tags/</loc>
   </url>
   <url>
+    <loc>http://localhost:1313/turning-the-pages-of-memory.html</loc>
+    <lastmod>2026-12-12T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>http://localhost:1313/blog/index.html</loc>
-    <lastmod>2026-11-01T00:00:00&#43;00:00</lastmod>
+    <lastmod>2026-12-12T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
+    <loc>http://localhost:1313/tags/%E5%86%99%E4%BD%9C/</loc>
+    <lastmod>2026-12-12T00:00:00&#43;00:00</lastmod>
   </url>
   <url>
     <loc>http://localhost:1313/tags/%E5%91%A8%E6%8A%A5/</loc>
@@ -740,10 +752,6 @@
   </url>
   <url>
     <loc>http://localhost:1313/blogs-i-like.html</loc>
-    <lastmod>2024-07-11T00:00:00&#43;00:00</lastmod>
-  </url>
-  <url>
-    <loc>http://localhost:1313/tags/%E5%86%99%E4%BD%9C/</loc>
     <lastmod>2024-07-11T00:00:00&#43;00:00</lastmod>
   </url>
   <url>
